@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Handler</title>
+    <link rel="stylesheet" href="style.css">
+    <link href='https://fonts.googleapis.com/css?family=Poppins' rel='stylesheet'>
+</head>
+
+<body>
+    <div class="header">
+        <h1>Welcome to TechCon 2025</h1>
+        <p><strong>The Ultimate Technology and Programming Conference</strong></p>
+    </div>
+    <div class="nav">
+        <a href="#about">About</a>
+        <a href="#schedule">Schedule</a>
+        <a href="#speakers">Speakers</a>
+        <a href="#register">Register</a>
+    </div>
+    <div class="about">
+        <h1>About the Event</h1>
+        <p>TechCon 2025 brings together leading minds in programming,
+            tech, and innovation. Join us for a day of insightful talks, hands-on workshops,
+            and an opportunity to network with fellow geeks and professionals from all around the world.</p>
+    </div>
+    <div class="event">
+        <h1>Events Schedule</h1>
+        <table>
+            <thead>
+                <tr>
+                    <th>Time</th>
+                    <th>Session</th>
+                    <th>Contest</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>9:00 AM</td>
+                    <td>Opening Keynote</td>
+                    <td>GeeksforGeeks Coding Plateform</td>
+                </tr>
+                <tr>
+                    <td>10:30 AM</td>
+                    <td>Understanding AI and Machine Learning</td>
+                    <td>Mr. Arvind Kumar</td>
+                </tr>
+                <tr>
+                    <td>1:00 PM</td>
+                    <td>Lunch Break</td>
+                    <td>-</td>
+                </tr>
+                <tr>
+                    <td>2:00 PM</td>
+                    <td>Exploring the Future of Cloud Computing</td>
+                    <td>Ms. Neha Gupta</td>
+                </tr>
+            </tbody>
+        </table>
+
+    </div>
+    <div class="speakers">
+        <h1>Meet the Speakers</h1>
+        <ul>
+            <li><strong>Dr. Radhika Sharma:</strong> AI Expert and Researcher</li>
+            <li><strong>Mr. Arvind Kumar:</strong> Senior Data Scientist at TechWave</li>
+            <li><strong>Ms. Neha Gupta:</strong> Cloud Computing Specialist at CloudTech</li>
+            <li><strong>Mr. Sandeep Reddy:</strong> Full Stack Developer and Open-Source Contributor</li>
+        </ul>
+    </div>
+    <div class="register">
+        <h1>Register</h1>
+        <form>
+            <label>
+                Name :
+                <input type="text" id="name" name="name" placeholder="Enter your name" required>
+            </label>
+            <label>
+                Email :
+                <input type="text" id="email" name="email" placeholder="Enter your email" required>
+            </label>
+            <label>
+                Contact Number :
+                <input type="text" id="contact" name="contact" placeholder="Enter your contact number" required>
+            </label>
+            <label>
+                Category :
+                <select name="category" id="category" required>
+                    <option value="">Select Category</option>
+                    <option value="student">Student</option>
+                    <option value="professional">Professional</option>
+                    <option value="speaker">Speaker</option>
+                </select>
+            </label>
+
+            <button class="btn">Register</button>
+        </form>
+
+    </div>
+    <br>
+</body>
+
+</html>
